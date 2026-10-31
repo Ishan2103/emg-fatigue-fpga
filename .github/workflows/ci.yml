@@ -1,0 +1,33 @@
+name: regression
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Icarus and Verilator
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog verilator
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python dependencies
+        run: pip install -r verif/requirements.txt
+
+      - name: Verilog testbenches
+        run: ./run_sim.sh
+
+      - name: Lint
+        run: ./lint.sh
+
+      - name: cocotb regression
+        run: make -C verif

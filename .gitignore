@@ -1,0 +1,44 @@
+# ---- simulation output ----
+sim/
+sim_build/
+*.vvp
+*.vcd
+*.fst
+*.lxt
+results.xml
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# ---- vivado ----
+*.jou
+*.log
+*.str
+.Xil/
+vivado_project/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.xpr
+*.bit
+*.ltx
+
+# ---- the dataset ----
+# 18 MB of someone else's CC BY data. rom/ holds the one channel the testbenches need;
+# the rest is downloaded from Zenodo when you want to re-run validate_subjects.py.
+data/
+
+# ---- personal, not for the repo ----
+NOTES.md
+
+# ---- editors and os ----
+.DS_Store
+.vscode/
+.idea/
+*.swp

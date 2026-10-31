@@ -1,0 +1,7 @@
+subject,mav0,zcr0,mav_ratio_100_120s,zcr_ratio_100_120s,caution_s,fatigue_s,reversed_control
+sub1,37,73,1.46,0.90,67.2,100.5,quiet
+sub2,40,78,1.48,0.88,58.2,89.6,quiet
+sub3,25,83,1.85,0.97,27.5,95.4,quiet
+sub4,38,69,1.49,0.98,25.0,-,quiet
+sub5,29,74,1.44,1.04,49.3,-,quiet
+sub8,36,78,1.24,0.87,59.5,77.4,quiet

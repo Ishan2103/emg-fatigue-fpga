@@ -1,0 +1,5 @@
+# Verification environment for emg_core_axi.
+# Pinned to the versions this regression was developed and passing against.
+cocotb==2.1.0
+cocotbext-axi==0.1.28
+numpy>=1.24
